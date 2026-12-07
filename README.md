@@ -1,33 +1,122 @@
-<h1 align="center">Hi 👋, I'm Nikhil Pathak</h1>
-<h3 align="center">CSE(AI) Student building full-stack web apps & exploring AI.</h3>
+# 👋 Hey there! I'm Nikhil Pathak
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=NikhilPathak24&label=Profile%20views&color=0e75b6&style=flat" alt="NikhilPathak24" /> </p>
+<h3 align="center">CSE (AI) Student | Full-Stack Developer | AI Enthusiast</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=NikhilPathak24" alt="NikhilPathak24" /></a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+Web+Experiences;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects;Learning+Something+New+Every+Day!" alt="Typing SVG" />
+</p>
 
-- 📫 How to reach me **nikhilpathak8941@gmail.com**
+<p align="center">
+  <a href="https://github.com/NikhilPathak24">
+    <img src="https://komarev.com/ghpvc/?username=NikhilPathak24&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/NikhilPathak24?tab=followers">
+    <img src="https://img.shields.io/github/followers/NikhilPathak24?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
+  </a>
+</p>
 
+---
 
+## 💫 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+🎓 I'm a Computer Science and Engineering student specializing in Artificial Intelligence.
 
+💻 I enjoy building full-stack web applications and exploring new technologies.
 
+🤖 Interested in Artificial Intelligence and its real-world applications.
 
+🌱 Always learning, experimenting, and improving my development skills.
 
+🎯 My goal is to turn creative ideas into useful, real-world projects.
 
+📫 **Reach me:** [nikhilpathak8941@gmail.com](mailto:nikhilpathak8941@gmail.com)
 
-<!--
-**NikhilPathak24/NikhilPathak24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💻 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,java,python,js" alt="Programming Languages" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend Technologies" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql" alt="Backend and Databases" />
+</p>
+
+**Other Tools**
+
+<p>
+  <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" width="42" height="42" alt="CanvasJS" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NikhilPathak24&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilPathak24&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=NikhilPathak24&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NikhilPathak24&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=NikhilPathak24&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies" />
+</p>
+
+---
+
+## ⭐ Featured Projects
+
+<p align="center">
+  <a href="https://github.com/NikhilPathak24?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Projects-Visit%20Repositories-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+  </a>
+</p>
+
+Check out my repositories to explore my latest work, experiments, and projects.
+
+---
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/NikhilPathak24">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:nikhilpathak8941@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Thanks for visiting my profile!</b>
+  <br/>
+  <i>Code. Create. Learn. Repeat. 🚀</i>
+</p>
