@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nikhil Pathak</h1>
 <h3 align="center">CSE(AI) Student building full-stack web apps & exploring AI.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nikhilpathak24&label=Profile%20views&color=0e75b6&style=flat" alt="nikhilpathak24" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=nikhilpathak24&label=Profile%20views&color=0e75b6&style=flat" alt="NikhilPathak24" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nikhilpathak24" alt="nikhilpathak24" /></a> </p>
 
